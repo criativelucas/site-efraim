@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Efraim Gomes · Fotografia Afetiva</title>
+  <meta name="description" content="Efraim Gomes — fotografia afetiva e autoral. Ensaios gestante, newborn, família, 15 anos, retratos e publicidade. Registrando histórias que merecem ser eternizadas." />
+
+  <meta property="og:title" content="Efraim Gomes · Fotografia Afetiva" />
+  <meta property="og:description" content="Ensaios gestante, newborn, família, 15 anos e retratos. Histórias eternizadas com luz e sensibilidade." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/gallery/gestante-03.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__brand" aria-label="Efraim Gomes — início">
+        <span class="nav__brand-name">Efraim Gomes</span>
+        <span class="nav__brand-sub">FOTOGRAFIAS</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Navegação principal">
+        <a href="#especialidades">Especialidades</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato" class="nav__cta">Contato</a>
+      </nav>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <div class="nav__mobile" id="navMobile">
+      <a href="#especialidades">Especialidades</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="top">
+    <div class="hero__media" data-parallax="0.35">
+      <div class="hero__img" style="background-image:url('assets/img/gallery/gestante-03.jpg')"></div>
+      <div class="hero__scrim"></div>
+    </div>
+
+    <div class="hero__content">
+      <h1 class="hero__title" data-reveal>
+        Histórias que<br /><em>merecem</em> ser<br />eternizadas
+      </h1>
+      <p class="hero__lead" data-reveal>
+        Ensaios gestante, newborn, família e retratos —
+        registrados com luz, calma e sensibilidade.
+      </p>
+      <div class="hero__actions" data-reveal>
+        <a href="#galeria" class="btn btn--light">Ver galeria</a>
+        <a href="#contato" class="btn btn--ghost-light">Agendar ensaio</a>
+      </div>
+    </div>
+
+    <a href="#manifesto" class="hero__scroll" aria-label="Rolar para baixo">
+      <span class="hero__scroll-line"></span>
+    </a>
+  </section>
+
+  <!-- ===================== MANIFESTO ===================== -->
+  <section class="manifesto" id="manifesto">
+    <div class="manifesto__bg" data-parallax="0.1" aria-hidden="true"></div>
+    <div class="container manifesto__container">
+      <p class="section__eyebrow section__eyebrow--light" style="margin-bottom: 2rem;" data-reveal>Fotografia afetiva &amp; autoral</p>
+      <p class="manifesto__text" data-reveal>
+        Cada gesto, cada olhar, cada detalhe.
+        <span>Transformo momentos reais em memórias que atravessam o tempo.</span>
+      </p>
+
+      <!-- Câmera 3D (model-viewer) -->
+      <div class="manifesto__camera" data-rotate-scroll>
+        <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+        <model-viewer src="assets/models/camera.glb" disable-zoom shadow-intensity="1" environment-image="neutral" field-of-view="25deg" interaction-prompt="none" orientation="180deg -90deg 180deg"></model-viewer>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ESPECIALIDADES ===================== -->
+  <section class="section especialidades" id="especialidades">
+    <div class="container">
+      <header class="section__head">
+        <p class="section__eyebrow" data-reveal>O que eu fotografo</p>
+        <h2 class="section__title" data-reveal>Especialidades</h2>
+      </header>
+
+      <div class="cards" id="cards">
+        <!-- populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALERIA ===================== -->
+  <section class="section galeria" id="galeria">
+    <div class="container">
+      <header class="section__head section__head--between">
+        <div>
+          <p class="section__eyebrow" data-reveal>Portfólio</p>
+          <h2 class="section__title" data-reveal>Galeria</h2>
+        </div>
+        <p class="galeria__hint" data-reveal>Role para ver mais ↓</p>
+      </header>
+    </div>
+
+    <div class="masonry" id="masonry" aria-live="polite">
+      <!-- columns injected by JS -->
+    </div>
+
+    <div class="masonry__sentinel" id="sentinel" aria-hidden="true">
+      <span class="masonry__spinner"></span>
+    </div>
+  </section>
+
+  <!-- ===================== SOBRE ===================== -->
+  <section class="section sobre" id="sobre">
+    <div class="container sobre__grid">
+      <div class="sobre__media" data-reveal>
+        <div class="sobre__img-wrap" data-parallax="0.12">
+          <img src="assets/img/portrait/efraim.png" alt="Retrato de Efraim Gomes em seu estúdio" loading="lazy" />
+        </div>
+      </div>
+
+      <div class="sobre__text">
+        <p class="section__eyebrow" data-reveal>Sobre</p>
+        <h2 class="sobre__title" data-reveal>Prazer, sou o Efraim.</h2>
+        <p data-reveal>
+          Fotógrafo apaixonado por registrar afetos. Da leveza de um ensaio
+          gestante à energia de uma festa infantil, meu trabalho nasce da
+          vontade de transformar instantes verdadeiros em memórias que duram
+          para sempre.
+        </p>
+        <p data-reveal>
+          Conduzo cada sessão com calma e um olhar autoral, cuidando da luz e
+          dos detalhes para que você se sinta à vontade — e o resultado seja tão
+          real quanto o momento vivido.
+        </p>
+        <ul class="sobre__stats" data-reveal>
+          <li><strong>Estúdio</strong><span>Ambiente acolhedor e equipado</span></li>
+          <li><strong>Autoral</strong><span>Direção de luz e pose</span></li>
+          <li><strong>Afetivo</strong><span>Foco na emoção real</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTATO ===================== -->
+  <section class="section contato" id="contato">
+    <div class="container contato__inner">
+      <p class="section__eyebrow section__eyebrow--light" data-reveal>Vamos conversar</p>
+      <h2 class="contato__title" data-reveal>Vamos eternizar<br />a sua história?</h2>
+      <p class="contato__lead" data-reveal>
+        Conte-me sobre o momento que você quer registrar. Respondo com carinho
+        para pensarmos juntos no seu ensaio.
+      </p>
+
+      <div class="contato__actions" data-reveal>
+        <a class="btn contato__btn-wpp" href="https://wa.me/5592992976893" target="_blank" rel="noopener" data-placeholder="whatsapp">
+          Falar pelo WhatsApp
+        </a>
+        <a class="btn contato__btn-insta" href="https://www.instagram.com/efraimgomesfotografias/" target="_blank" rel="noopener">
+          Instagram @efraimgomesfotografias
+        </a>
+      </div>
+      <p class="contato__note" data-reveal>Atendimento com hora marcada · Estúdio &amp; externas</p>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="footer__brand">Efraim Gomes<span>FOTOGRAFIAS</span></a>
+      <nav class="footer__links" aria-label="Rodapé">
+        <a href="#especialidades">Especialidades</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#sobre">Sobre</a>
+        <a href="https://www.instagram.com/efraimgomesfotografias/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+      <p class="footer__copy">© <span id="year"></span> Efraim Gomes · Fotografia afetiva</p>
+    </div>
+  </footer>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Visualização da foto">
+    <button class="lightbox__close" id="lbClose" aria-label="Fechar">&times;</button>
+    <button class="lightbox__nav lightbox__prev" id="lbPrev" aria-label="Anterior">&#8249;</button>
+    <figure class="lightbox__figure">
+      <img id="lbImg" src="" alt="" />
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__next" id="lbNext" aria-label="Próxima">&#8250;</button>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
